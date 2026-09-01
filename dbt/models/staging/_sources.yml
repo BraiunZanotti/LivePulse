@@ -1,0 +1,18 @@
+version: 2
+
+sources:
+  - name: raw
+    database: livepulse-506816
+    schema: livepulse_raw
+    tables:
+      - name: dim_unidades
+      - name: dim_especialidades
+      - name: dim_classificacao_manchester
+      - name: dim_calendario
+      - name: dim_profissionais
+      - name: dim_pacientes
+      - name: fato_escalas
+      - name: fato_atendimentos
+      - name: fato_avaliacoes
+      - name: fato_agendamentos
+      - name: fato_lista_espera_agendamento

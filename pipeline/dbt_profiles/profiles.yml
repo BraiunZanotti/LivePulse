@@ -1,0 +1,14 @@
+livepulse:
+  outputs:
+    dev:
+      dataset: livepulse
+      job_execution_timeout_seconds: 300
+      job_retries: 1
+      keyfile: /opt/airflow/keys/dbt-service-account.json
+      location: us-central1
+      method: service-account
+      priority: interactive
+      project: livepulse-506816
+      threads: 4
+      type: bigquery
+  target: dev

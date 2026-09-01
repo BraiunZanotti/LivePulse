@@ -1,0 +1,30 @@
+# Segredos e credenciais — NUNCA versionar
+keys/
+*.json
+!package.json
+!package-lock.json
+
+# Ambientes virtuais
+venv/
+env/
+__pycache__/
+*.pyc
+
+# dbt
+target/
+dbt_packages/
+logs/
+
+# Airflow
+pipeline/logs/
+pipeline/plugins/
+
+# Power BI (arquivo binário pesado — se quiser versionar, tira essa linha)
+*.pbix
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Node (se algum dia usar)
+node_modules/
