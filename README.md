@@ -52,8 +52,7 @@ BigQuery Gold → Cloud Function → Cloud Scheduler (a cada 1min) → tabela li
 
 - Painel Lista de Espera (público): https://app.powerbi.com/view?r=eyJrIjoiZTBiNjAzNzYtZGNmNC00YmNjLThkMjktMDQ0ZGY3Njc0ZjMwIiwidCI6IjExZGJiZmUyLTg5YjgtNDU0OS1iZTEwLWNlYzM2NGU1OTU1MSIsImMiOjR9
 - Painel Atendimento/Visão Geral: https://app.powerbi.com/view?r=eyJrIjoiNzMxNTVmNjUtYzk3MS00NDNmLThlY2QtYjc5ZjFlYjVmYmQwIiwidCI6IjExZGJiZmUyLTg5YjgtNDU0OS1iZTEwLWNlYzM2NGU1OTU1MSIsImMiOjR9
-- Painel Tempo Real / Estimativa de Espera: https://app.powerbi.com/view?r=eyJrIjoiMjM5YTk3NGEtNzJhYS00M2RlLTgxNjMtNGU4NGViZGJjZGQ5IiwidCI6IjExZGJiZmUyLTg5YjgtNDU0OS1iZTEwLWNlYzM2NGU1OTU1MSIsImMiOjR9
-- Vídeo pitch: *adicionar link aqui*
+- Vídeo pitch Feito para Faculdade: https://www.youtube.com/watch?v=OtADsHOBbeo&feature=youtu.be
 
 ## Roadmap futuro
 
